@@ -9,6 +9,8 @@ wheels/
 
 # images
 source_images/
+source_images_sample/
+source_images_hardsamples/
 output_images/
 
 # Virtual environments
